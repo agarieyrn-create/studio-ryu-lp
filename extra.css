@@ -31,3 +31,9 @@
 .x-num{position:absolute;inset:0;display:flex;align-items:baseline;justify-content:center;align-content:center;flex-wrap:wrap;font-weight:900}
 .x-num em{font-style:normal;font-size:84px;line-height:1;font-variant-numeric:tabular-nums}
 .x-num span{font-size:20px}
+/* 無料体験の流れ（説明と60分の動きを1つにまとめた） */
+.x-ryu.tint{padding:112px 0}
+.x-ryu.tint .seg{stroke:#eee3da}
+.x-ryu .x-grid{margin-top:40px}
+.x-photo{display:block;width:100%;aspect-ratio:12/5;object-fit:cover;margin-top:56px}
+@media(max-width:820px){.x-ryu.tint{padding:72px 0}.x-photo{aspect-ratio:3/2;margin-top:40px}}
