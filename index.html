@@ -127,6 +127,17 @@ footer{padding:36px 0 44px;font-size:12px;color:var(--mute)}
 <link rel="stylesheet" href="motion.css">
 <link rel="preload" as="image" href="images/hero.webp">
 <link rel="stylesheet" href="extra.css">
+
+<style>
+.detail-gallery{background:#eee3da;color:#302925;padding:clamp(42px,7vw,92px) 0}
+.detail-gallery .detail-lead{margin:0 0 24px;max-width:64ch;line-height:1.75}
+.detail-gallery .detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,26px)}
+.detail-gallery figure{margin:0;min-width:0}
+.detail-gallery figure img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
+.detail-gallery figcaption{padding:8px 0 0;font-size:.88rem;line-height:1.45;letter-spacing:.03em}
+.detail-gallery small{display:block;margin-top:18px;font-size:.73rem}
+@media(max-width:720px){.detail-gallery .detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body data-fx="wipe">
 <header>
@@ -264,6 +275,21 @@ footer{padding:36px 0 44px;font-size:12px;color:var(--mute)}
         <div><b>着替える場所やシャワーはありますか？</b><span>個室の更衣室があります。シャワーはありませんが、汗ふきシートをご用意しています。</span></div>
         <div><b>体に不安があっても受けられますか？</b><span>持病やけががある場合は、事前にお知らせください。必要に応じて、医師へのご確認をおすすめします。</span></div>
       </div>
+    </div>
+  </section>
+
+  
+  <section class="detail-gallery" aria-labelledby="detail-gallery-title">
+    <div class="wrap">
+      <h2 id="detail-gallery-title">体験前に、個室の中をのぞく</h2>
+      <p class="detail-lead">初めてでもイメージしやすいように、トレーニングする場所と道具を紹介します。</p>
+      <div class="detail-grid">
+        <figure><img width="760" height="504" src="images/detail-training-floor.webp" alt="光が入るトレーニングスペース" loading="lazy" decoding="async"><figcaption>光が入るトレーニングスペース</figcaption></figure>
+        <figure><img width="760" height="504" src="images/detail-rack-setting.webp" alt="体格に合わせてラックを調整" loading="lazy" decoding="async"><figcaption>体格に合わせてラックを調整</figcaption></figure>
+        <figure><img width="760" height="504" src="images/detail-mobility-tools.webp" alt="マット・バンド・フォームローラー" loading="lazy" decoding="async"><figcaption>マット・バンド・フォームローラー</figcaption></figure>
+        <figure><img width="760" height="504" src="images/detail-studio-bench.webp" alt="休憩用のベンチ" loading="lazy" decoding="async"><figcaption>休憩用のベンチ</figcaption></figure>
+      </div>
+      <small>掲載写真は、架空の制作例に合わせたAI生成イメージです。</small>
     </div>
   </section>
 
