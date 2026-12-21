@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Studio RYU｜豊見城市の完全個室パーソナルジム（デザイン見本 v2）</title>
+<meta name="description" content="沖縄県豊見城市の完全個室パーソナルトレーニングジム「Studio RYU」のデザイン見本です。※架空のジムによる制作例です。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e2531d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../images/hero.webp">
+<style>
+:root{--bk:#111110;--bk2:#1b1b19;--ink:#f3f1ec;--mute:#9a978f;--or:#e2531d;--line:#33322f;--max:1200px;--g:24px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:"Noto Sans JP",sans-serif;background:var(--bk);color:var(--ink);line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--g)}
+.en{font-family:Anton,"Noto Sans JP",sans-serif;font-weight:400;letter-spacing:.02em}
+.kicker{font-family:Anton,sans-serif;font-size:14px;letter-spacing:.22em;color:var(--or)}
+h2{font-weight:900;font-size:clamp(30px,4.6vw,58px);line-height:1.25;letter-spacing:-.01em;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid var(--or)}
+.btn.or{background:var(--or);color:#fff}
+.btn.or:hover{background:#c8461a;border-color:#c8461a}
+.btn.ln{border-color:var(--ink);color:var(--ink)}
+.btn.ln:hover{background:var(--ink);color:var(--bk)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:30;height:68px;display:flex;align-items:center;transition:background .3s}
+.hd.on{background:rgba(17,17,16,.94);border-bottom:1px solid var(--line)}
+.hd .wrap{width:100%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:Anton,sans-serif;font-size:24px;letter-spacing:.08em;text-decoration:none}
+.hd nav{display:flex;align-items:center;gap:26px;font-size:14px}
+.hd nav a{text-decoration:none;color:#d6d3cc}
+.hd nav a:hover{color:#fff}
+.hd nav .btn{min-height:44px;padding:0 18px;font-size:14px;color:#fff}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;filter:grayscale(.35) brightness(.5)}
+.hero .wrap{position:relative;width:100%;padding-bottom:56px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end}
+.hero .area{font-size:14px;letter-spacing:.12em;color:#d8d5ce}
+.hero h1{font-weight:900;font-size:clamp(40px,7.2vw,104px);line-height:1.12;letter-spacing:-.02em;margin-top:18px}
+.hero h1 em{font-style:normal;color:var(--or)}
+.hero .lead{margin-top:22px;max-width:30em;color:#e4e1da}
+.hero .btns{margin-top:32px}
+.zero{border:2px solid var(--or);padding:20px 26px 18px;text-align:left;background:rgba(17,17,16,.72);min-width:220px}
+.zero small{display:block;font-size:14px;font-weight:700;letter-spacing:.06em}
+.zero .en{display:block;font-size:96px;line-height:1;color:var(--or);margin-top:6px}
+.zero span{display:block;font-size:13px;color:#d8d5ce;margin-top:8px}
+
+section{padding:120px 0}
+
+/* やめた理由 */
+.quit{background:var(--ink);color:var(--bk)}
+.quit h2{max-width:14em}
+.quit ol{list-style:none;margin-top:56px;border-top:2px solid var(--bk)}
+.quit li{display:grid;grid-template-columns:1fr 1fr;gap:12px 48px;padding:34px 0;border-bottom:1px solid #cfccc4;align-items:center}
+.quit s{position:relative;text-decoration:none;font-weight:900;font-size:clamp(22px,2.8vw,34px);line-height:1.35;display:inline}
+.quit s::after{content:"";position:absolute;left:0;right:0;top:54%;height:4px;background:var(--or);transform:scaleX(0);transform-origin:left;transition:transform .8s cubic-bezier(.7,0,.2,1) .2s}
+.quit li.in s::after{transform:scaleX(1)}
+.quit p{font-size:16px;font-weight:500}
+.quit p b{display:block;font-size:20px;font-weight:900;color:var(--or);margin-bottom:4px}
+
+/* 続く理由 */
+.why .grid{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:center;margin-top:56px}
+.why .ph{position:relative}
+.why .ph img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.why dl>div{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:28px 0;border-top:1px solid var(--line)}
+.why dl>div:last-child{border-bottom:1px solid var(--line)}
+.why dt{font-family:Anton,sans-serif;font-size:44px;line-height:1;color:var(--or)}
+.why dd b{display:block;font-size:21px;font-weight:900}
+.why dd span{color:#cfccc4;font-size:15px}
+
+.band{position:relative;padding:0}
+.band img{width:100%;height:min(70vh,640px);object-fit:cover;filter:brightness(.72)}
+.band p{position:absolute;left:var(--g);right:var(--g);bottom:34px;max-width:var(--max);margin:0 auto;font-weight:900;font-size:clamp(22px,3.2vw,40px)}
+
+/* 体験60分 */
+.trial{background:var(--bk2)}
+.trial .top{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end}
+.trial .top img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 30%}
+.tl{margin-top:64px}
+.tl .bar{display:flex;height:14px;background:#2a2926}
+.tl .bar i{display:block;height:100%;transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.tl.in .bar i{transform:none}
+.tl .bar i:nth-child(1){width:25%;background:var(--or)}
+.tl .bar i:nth-child(2){width:58.33%;background:#f3f1ec;transition-delay:.5s}
+.tl .bar i:nth-child(3){width:16.67%;background:#77746d;transition-delay:1s}
+.tl .scale{display:flex;justify-content:space-between;font-family:Anton,sans-serif;font-size:15px;color:var(--mute);margin-top:8px}
+.tl ol{list-style:none;display:grid;grid-template-columns:25% 58.33% 16.67%;margin-top:24px}
+.tl li{padding-right:20px}
+.tl li .en{font-size:30px;line-height:1}
+.tl li b{display:block;font-size:18px;margin-top:8px}
+.tl li span{font-size:14px;color:#cfccc4}
+.trial .how{margin-top:40px;padding:20px 24px;border:1px solid var(--line);font-size:15px;color:#d8d5ce}
+
+/* 料金 */
+.price .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:56px;background:var(--line);border:2px solid var(--line)}
+.price .c{background:var(--bk);padding:28px 24px 30px;display:flex;flex-direction:column}
+.price .c.hot{background:var(--or);color:#fff}
+.price .c small{font-size:14px;font-weight:700}
+.price .c .en{font-size:clamp(40px,4.2vw,58px);line-height:1.05;margin-top:20px}
+.price .c .en sup{font-size:.45em;vertical-align:.9em;margin-right:2px}
+.price .c p{font-size:14px;color:#cfccc4;margin-top:10px}
+.price .c.hot p{color:#fff}
+.price .meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px;font-size:14px;color:#cfccc4}
+.price .meta b{color:var(--ink)}
+
+/* トレーナー */
+.coach{background:var(--ink);color:var(--bk)}
+.coach .grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center}
+.coach img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.coach .lead{margin-top:20px;font-size:17px;max-width:32em}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:36px;border-top:2px solid var(--bk);padding-top:24px}
+.stats .en{display:block;font-size:64px;line-height:1}
+.stats .en small{font-family:"Noto Sans JP";font-size:18px;font-weight:900;margin-left:4px}
+.stats span{font-size:14px;color:#55524c}
+.coach ul{list-style:none;margin-top:24px;font-size:15px}
+.coach li{padding:10px 0;border-bottom:1px solid #cfccc4}
+.coach li b{display:inline-block;width:6.5em}
+.coach .name{margin-top:22px;font-weight:900;font-size:18px}
+.coach .name span{font-weight:400;font-size:13px;color:#55524c;margin-left:10px}
+
+/* 声 */
+.voice .grid{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:start;margin-top:48px}
+.voice blockquote{padding:28px 0;border-top:1px solid var(--line)}
+.voice blockquote:last-child{border-bottom:1px solid var(--line)}
+.voice blockquote p{font-size:clamp(18px,2vw,23px);font-weight:700;line-height:1.7}
+.voice cite{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:10px}
+.voice img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+
+/* 個室の中 */
+.room{background:var(--bk2);padding-bottom:100px}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding:0 var(--g) 18px;scrollbar-color:#55524c transparent}
+.strip figure{flex:0 0 min(78vw,460px);scroll-snap-align:start}
+.strip img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.strip figcaption{font-size:14px;margin-top:10px;color:#d8d5ce}
+.room .hint{font-size:13px;color:var(--mute);margin-top:8px}
+
+/* FAQ */
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-weight:700;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:Anton,sans-serif;font-size:26px;line-height:1;color:var(--or)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 0 24px;color:#d8d5ce;max-width:46em}
+.faq .list{margin-top:40px}
+
+/* 最後の申し込み */
+.go{background:var(--or);color:#fff;padding:100px 0}
+.go h2{font-size:clamp(38px,7vw,96px);line-height:1.1;margin-top:0}
+.go p{margin-top:18px;font-size:17px}
+.go .btns{margin-top:34px}
+.go .btn{border-color:#111}
+.go .btn.dk{background:#111;color:#fff}
+.go .btn.dk:hover{background:#000}
+.go .btn.ln{border-color:#fff;color:#fff}
+.go .btn.ln:hover{background:#fff;color:var(--or)}
+.access{padding:90px 0}
+.access .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.access dl>div{display:grid;grid-template-columns:7em 1fr;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.access dl>div:first-child{border-top:1px solid var(--line)}
+.access dt{color:var(--mute)}
+.access img{width:100%;aspect-ratio:3/2;object-fit:cover}
+
+footer{padding:40px 0 48px;font-size:12px;color:var(--mute);border-top:1px solid var(--line)}
+footer .back{margin-top:10px}
+
+.bar{display:none}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#fff;color:#111;font-size:13px;padding:10px 16px;z-index:60;max-width:calc(100% - 32px);text-align:center}
+
+/* 出現 */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .hero h1 .ln{display:block;overflow:hidden}
+.js .hero h1 .ln>span{display:block;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.js .hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.js .hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+@keyframes up{to{transform:none}}
+
+@media(max-width:900px){
+  :root{--g:20px}
+  section{padding:84px 0}
+  .hd nav a:not(.btn){display:none}
+  .hero .wrap{grid-template-columns:1fr;padding-bottom:40px;padding-top:110px}
+  .zero{min-width:0;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding:14px 18px}
+  .zero .en{font-size:60px;margin:0}
+  .zero span{margin:0}
+  .hero .btns .btn{flex:1 1 100%}
+  .quit li{grid-template-columns:1fr;padding:26px 0}
+  .why .grid,.trial .top,.coach .grid,.voice .grid,.access .grid{grid-template-columns:1fr;gap:36px}
+  .why dl>div{grid-template-columns:96px 1fr}
+  .why dt{font-size:34px}
+  .tl ol{grid-template-columns:1fr;gap:18px}
+  .tl li{padding:0 0 0 16px;border-left:4px solid var(--or)}
+  .tl li:nth-child(2){border-color:#f3f1ec}
+  .tl li:nth-child(3){border-color:#77746d}
+  .price .cards{grid-template-columns:1fr 1fr}
+  .voice img{aspect-ratio:3/2}
+  .go .btn{flex:1 1 100%}
+  body{padding-bottom:64px}
+  .bar{display:grid;grid-template-columns:2fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:40;border-top:1px solid var(--line)}
+  .bar a{display:flex;align-items:center;justify-content:center;min-height:60px;font-weight:700;text-decoration:none;background:var(--bk)}
+  .bar a.m{background:var(--or);color:#fff}
+}
+@media(max-width:520px){
+  .price .cards{grid-template-columns:1fr}
+  .price .c{flex-direction:row;flex-wrap:wrap;align-items:baseline;justify-content:space-between;padding:20px}
+  .price .c .en{margin-top:0;font-size:44px}
+  .price .c p{flex-basis:100%;margin-top:2px}
+}
+@media(prefers-reduced-motion:reduce){.js .rv,.js .hero h1 .ln>span{opacity:1;transform:none;animation:none;transition:none}.quit s::after,.tl .bar i{transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <div class="wrap">
+    <a class="logo" href="#top">STUDIO RYU</a>
+    <nav>
+      <a href="#why">続く理由</a>
+      <a href="#trial">無料体験</a>
+      <a href="#price">料金</a>
+      <a href="#access">アクセス</a>
+      <a class="btn or" href="#" data-link="line">無料体験を申し込む</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <img fetchpriority="high" decoding="async" width="2560" height="1441" src="../images/hero.webp" alt="大きな窓から光が入る完全個室のトレーニングジム">
+    <div class="wrap">
+      <div>
+        <p class="area">豊見城市｜完全個室のパーソナルジム</p>
+        <h1><span class="ln"><span>運動が</span></span><span class="ln"><span><em>続かなかった</em>人の、</span></span><span class="ln"><span>はじめての個室ジム。</span></span></h1>
+        <p class="lead">人の目を気にせず、自分のペースで。トレーナーがマンツーマンで、体づくりを最初から支えます。</p>
+        <div class="btns">
+          <a class="btn or" href="#" data-link="line">LINEで無料体験を申し込む</a>
+          <a class="btn ln" href="tel:0980000000">電話で相談する　098-000-0000</a>
+        </div>
+      </div>
+      <div class="zero">
+        <small>初回体験 60分</small>
+        <b class="en">¥0</b>
+        <span>入会金・事務手数料も0円</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="quit">
+    <div class="wrap">
+      <p class="kicker">WHY YOU QUIT</p>
+      <h2 class="rv">こんな理由で、運動をあきらめていませんか。</h2>
+      <ol>
+        <li class="rv"><s>三日坊主で終わってしまう</s><p><b>マンツーマンで、毎回いっしょに。</b>ひとりで続けなくて大丈夫です。やり方が合っているかも、その場で確かめます。</p></li>
+        <li class="rv"><s>ジムは周りの目が気になる</s><p><b>完全個室・貸切です。</b>ほかの会員さんと重なりません。器具の使い方も最初から教えます。</p></li>
+        <li class="rv"><s>自己流で、体を痛めそう</s><p><b>体力に合わせて調整します。</b>腰やひざが心配な方も、無理のない動き方から始めます。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap">
+      <p class="kicker">KEEP GOING</p>
+      <h2 class="rv">続けられる理由が、<br>この個室にあります。</h2>
+      <div class="grid">
+        <div class="ph rv"><img width="1536" height="1024" src="../images/session.webp" alt="トレーナーがダンベルのフォームを指導している" loading="lazy" decoding="async"></div>
+        <dl class="rv">
+          <div><dt>PRIVATE</dt><dd><b>完全個室・貸切</b><span>ほかの会員さんと重なりません。気兼ねなく、集中できます。</span></dd></div>
+          <div><dt>1on1</dt><dd><b>1回60分のマンツーマン</b><span>その日の体調に合わせて、メニューを調整します。</span></dd></div>
+          <div><dt>FOOD</dt><dd><b>食事のアドバイス付き</b><span>無理な制限はせず、毎日の食事を整えるコツをお伝えします。</span></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <img width="2304" height="1536" src="../images/equipment.webp" alt="ダンベルとケトルベル、ヨガマットの並ぶ個室" loading="lazy" decoding="async">
+    <p>必要な器具は、すべてそろっています。</p>
+  </section>
+
+  <section class="trial" id="trial">
+    <div class="wrap">
+      <div class="top">
+        <div>
+          <p class="kicker">FREE TRIAL 60MIN</p>
+          <h2 class="rv">はじめての方は、<br>まず60分の体験から。</h2>
+        </div>
+        <img class="rv" width="1536" height="1024" src="../images/counseling.webp" alt="トレーナーと向かい合ってカウンセリングを受ける" loading="lazy" decoding="async">
+      </div>
+      <div class="tl" id="tl">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="scale" aria-hidden="true"><span>0</span><span>15</span><span>50</span><span>60 MIN</span></div>
+        <ol>
+          <li><span class="en">15</span><b>カウンセリング</b><span>目標や体の状態を伺います。体組成も測ります。</span></li>
+          <li><span class="en">35</span><b>体験トレーニング</b><span>無理のない内容で、実際に体を動かします。</span></li>
+          <li><span class="en">10</span><b>プランのご案内</b><span>ご希望の場合のみ。無理な勧誘はしません。</span></li>
+        </ol>
+      </div>
+      <p class="how">お申し込みはLINEか電話で、ご希望の日時をお知らせください。動きやすい服装と、室内用のシューズでお越しください。</p>
+    </div>
+  </section>
+
+  <section class="price" id="price">
+    <div class="wrap">
+      <p class="kicker">PRICE</p>
+      <h2 class="rv">通いやすい、シンプルな料金です。</h2>
+      <div class="cards rv">
+        <div class="c hot"><small>無料体験　60分</small><b class="en"><sup>¥</sup>0</b><p>カウンセリング・体験トレーニング</p></div>
+        <div class="c"><small>月4回プラン　60分×4</small><b class="en"><sup>¥</sup>26,400</b><p>1回あたり ¥6,600</p></div>
+        <div class="c"><small>月8回プラン　60分×8</small><b class="en"><sup>¥</sup>46,200</b><p>1回あたり ¥5,775</p></div>
+        <div class="c"><small>都度払い　60分</small><b class="en"><sup>¥</sup>7,700</b><p>好きな日に1回ずつ</p></div>
+      </div>
+      <div class="meta"><span><b>入会金・事務手数料</b>　0円</span><span><b>開始時期</b>　月の途中からでも始められます</span></div>
+      <p class="note">※料金は税込です。すべて架空の内容です。</p>
+    </div>
+  </section>
+
+  <section class="coach">
+    <div class="wrap grid">
+      <img class="rv" width="1122" height="1402" src="../images/trainer.webp" alt="トレーナーの龍崎" loading="lazy" decoding="async">
+      <div>
+        <p class="kicker">TRAINER</p>
+        <h2 class="rv">「できた」を、<br>一緒に増やします。</h2>
+        <p class="lead">運動が苦手だった自分だからこそ、初心者の気持ちがわかります。小さな目標を積み重ねて、続けられる体づくりをお手伝いします。</p>
+        <div class="stats">
+          <div><b class="en" data-n="8">8<small>年</small></b><span>指導歴</span></div>
+          <div><b class="en" data-n="1200">1,200<small>人+</small></b><span>延べ指導人数</span></div>
+        </div>
+        <ul>
+          <li><b>資格</b>NSCA-CPT（架空）／食生活アドバイザー（架空）</li>
+          <li><b>得意分野</b>運動初心者の習慣づくり、姿勢改善、産後の体力づくり</li>
+        </ul>
+        <p class="name">龍崎 悠<span>トレーナー（架空の人物・経歴）</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="voice">
+    <div class="wrap">
+      <p class="kicker">VOICE</p>
+      <h2 class="rv">続けている人の、正直な感想。</h2>
+      <div class="grid">
+        <div>
+          <blockquote class="rv"><p>運動は苦手でしたが、一人ひとりに合わせてくれるので、続いています。</p><cite>40代・会社員（架空）</cite></blockquote>
+          <blockquote class="rv"><p>完全個室なので、人目を気にせず通えます。姿勢が変わったと言われました。</p><cite>30代・主婦（架空）</cite></blockquote>
+          <blockquote class="rv"><p>仕事帰りの21時まで開いているので、残業があっても通えています。</p><cite>20代・看護師（架空）</cite></blockquote>
+          <p class="note">※個人の感想です。効果には個人差があり、結果を保証するものではありません。</p>
+        </div>
+        <img class="rv" width="1536" height="1024" src="../images/stretch.webp" alt="ヨガマットの上でストレッチを補助してもらう" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section class="room">
+    <div class="wrap">
+      <p class="kicker">INSIDE</p>
+      <h2 class="rv">体験前に、個室の中をのぞく。</h2>
+      <p class="hint">横にスクロールして見られます。</p>
+    </div>
+    <div class="strip">
+      <figure><img width="760" height="504" src="../images/detail-training-floor.webp" alt="光が入るトレーニングスペース" loading="lazy" decoding="async"><figcaption>光が入るトレーニングスペース</figcaption></figure>
+      <figure><img width="760" height="504" src="../images/detail-rack-setting.webp" alt="体格に合わせてラックを調整" loading="lazy" decoding="async"><figcaption>体格に合わせてラックを調整</figcaption></figure>
+      <figure><img width="760" height="504" src="../images/detail-mobility-tools.webp" alt="マット・バンド・フォームローラー" loading="lazy" decoding="async"><figcaption>マット・バンド・フォームローラー</figcaption></figure>
+      <figure><img width="760" height="504" src="../images/detail-studio-bench.webp" alt="休憩用のベンチ" loading="lazy" decoding="async"><figcaption>休憩用のベンチ</figcaption></figure>
+    </div>
+    <div class="wrap"><p class="note">掲載写真は、架空の制作例に合わせたAI生成イメージです。</p></div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2 class="rv">よくあるご質問</h2>
+      <div class="list">
+        <details><summary>運動経験がなくても大丈夫ですか？</summary><p>はい。初心者の方が中心です。体力に合わせて内容を調整します。</p></details>
+        <details><summary>服装や持ち物は？</summary><p>動きやすい服装と、室内用のシューズをご用意ください。タオルの貸出もあります。</p></details>
+        <details><summary>勧誘はありますか？</summary><p>無理な勧誘は一切しません。体験だけでもご利用いただけます。</p></details>
+        <details><summary>どのくらいの頻度で通えばよいですか？</summary><p>目標によって異なります。カウンセリングでご相談ください。</p></details>
+        <details><summary>着替える場所やシャワーはありますか？</summary><p>個室の更衣室があります。シャワーはありませんが、汗ふきシートをご用意しています。</p></details>
+        <details><summary>体に不安があっても受けられますか？</summary><p>持病やけががある場合は、事前にお知らせください。必要に応じて、医師へのご確認をおすすめします。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="go">
+    <div class="wrap">
+      <h2>まずは、<br>無料体験から。</h2>
+      <p>LINEで24時間受付中です。お電話でも承ります。</p>
+      <div class="btns">
+        <a class="btn dk" href="#" data-link="line">LINEで無料体験を申し込む</a>
+        <a class="btn ln" href="tel:0980000000">電話で相談する　098-000-0000</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="access" id="access">
+    <div class="wrap grid">
+      <div>
+        <p class="kicker">ACCESS</p>
+        <dl style="margin-top:24px">
+          <div><dt>住所</dt><dd>〒901-0200<br>沖縄県豊見城市○○1-2-3（架空）</dd></div>
+          <div><dt>電話</dt><dd><a href="tel:0980000000">098-000-0000</a>（架空）</dd></div>
+          <div><dt>営業時間</dt><dd>7:00〜21:00（完全予約制）</dd></div>
+          <div><dt>定休日</dt><dd>日曜日</dd></div>
+          <div><dt>駐車場</dt><dd>3台（無料）</dd></div>
+        </dl>
+      </div>
+      <img width="1536" height="1024" src="../images/entrance.webp" alt="Studio RYUの入口" loading="lazy" decoding="async">
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">このページは、架空のパーソナルトレーニングジム「Studio RYU」によるデザイン制作例です。住所・電話番号・料金・人物・声を含む掲載情報はすべて架空で、実在の店舗・人物とは関係ありません。掲載画像は画像生成によるイメージです。<p class="back"><a href="https://agarieyrn-create.github.io/#work-studio-ryu-lp">制作サイト一覧へ戻る</a></p></div>
+</footer>
+
+<nav class="bar" aria-label="お申し込み"><a class="m" href="#" data-link="line">無料体験を申し込む</a><a href="tel:0980000000">電話</a></nav>
+
+<script src="../links.js" defer></script>
+<script>
+(function () {
+  var hd = document.getElementById('hd');
+  function onScroll() { hd.classList.toggle('on', window.scrollY > 40); }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  var els = [].slice.call(document.querySelectorAll('.rv,.quit li,#tl'));
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  els.forEach(function (e) { io.observe(e); });
+})();
+</script>
+</body>
+</html>
